@@ -147,4 +147,8 @@ The application is contained within `main.go`. Key components include:
 
 This project serves as a foundational example of how to build a CLI chat application that interfaces with local LLMs via Ollama.
 
+## Write-ups
 
+I wrote about this on my blog:
+
+- [Agent Building: Ollama Hosted Models Token per Second](https://blog.herlein.com/post/agent-building/)
